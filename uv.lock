@@ -270,7 +270,7 @@ wheels = [
 
 [[package]]
 name = "eyeflow"
-version = "0.11.3"
+version = "0.11.4rc1"
 source = { editable = "." }
 dependencies = [
     { name = "h5py" },
